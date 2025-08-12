@@ -1,0 +1,6 @@
+Leon,Alex,10,filete
+ Leon, simba, 5, carne
+Mono, jorge, 2, banana
+Leon, nala, 4, carne
+Elefante, dumbo, 2, mani
+Pudu, bambi, 1, hojas
